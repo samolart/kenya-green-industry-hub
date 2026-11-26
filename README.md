@@ -25,7 +25,6 @@ A hypothesis-driven strategy assessment. **Question:** should Kenya position its
 | [`model/kenya_green_hub_model.xlsx`](model/kenya_green_hub_model.xlsx) | 11-sheet scenario model with live formulas, source register and integrity checks |
 | [`docs/executive_summary.md`](docs/executive_summary.md) | One-page executive summary |
 | [`docs/methods_appendix.md`](docs/methods_appendix.md) | Issue tree, hypotheses, calculations, scenarios, limits |
-| [`docs/cv_and_application_kit.md`](docs/cv_and_application_kit.md) | CV bullets and interview preparation |
 
 ## Repository layout
 
