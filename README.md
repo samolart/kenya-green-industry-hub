@@ -59,4 +59,4 @@ Several grid inputs come from press reports quoting Kenya Power and EPRA briefin
 
 ## Author
 
-Samatar Ahmed · BSc Economics · October 2026
+Samatar Ahmed
